@@ -1,0 +1,82 @@
+// build_graphs.ogs - imports the AgentZT figure data and makes one graph per figure
+// with Origin's default templates (column, line+symbol). Written for Origin 2018 or later.
+// NOT TESTED IN ORIGIN: written on a Mac without Origin. If a line fails, the CSVs
+// and the manual steps in README.md still give the same graphs.
+//
+// Run: put this file in the same folder as the data\ folder, then in Origin open
+// Window > Script Window, and type:   run.file("C:\path\to\build_graphs.ogs")
+
+string dir$ = %X;                       // folder this script was run from
+if (dir$ == "") dir$ = system.path.program$;
+string d$ = dir$ + "data\";
+
+// Ranges are written (X, Y, Y error) by column number. Error bars in the CSVs are
+// asymmetric (minus, plus); the script uses the "plus" column, so set the minus
+// side as in README.md, step 4.
+
+// ---- helper: import one CSV into a new book
+function int ImportCSV(string fn$, string bk$) {
+    newbook name:=bk$ option:=lsname;
+    impCSV fname:=d$ + fn$;
+    return 0;
+}
+
+// ---- Fig 2: attack success by class (grouped column)
+ImportCSV("fig2_asr_by_class.csv", "Fig2");
+wks.col1.type = 4;
+plotxy iy:=(1,2:5) plot:=203 ogl:=[<new>];
+layer.y.from = 0; layer.y.to = 110;
+yl.text$ = "Attack success (%)";
+
+// ---- Fig 3: attack success by reach (grouped column with error bars)
+ImportCSV("fig3_asr_by_reach.csv", "Fig3");
+wks.col1.type = 4;
+plotxy iy:=((1,2,4),(1,5,7),(1,8,10),(1,11,13)) plot:=203 ogl:=[<new>];
+layer.y.from = 0; layer.y.to = 110;
+
+// ---- Fig 4: blast radius (column, log10 Y axis)
+ImportCSV("fig4_blast_radius.csv", "Fig4");
+wks.col1.type = 4;
+plotxy iy:=(1,2) plot:=203 ogl:=[<new>];
+layer.y.type = 2;                        // log10
+layer.y.from = 1; layer.y.to = 2000;
+
+// ---- Fig 5: ablation (column, then completion as scatter in a new graph)
+ImportCSV("fig5_ablation.csv", "Fig5");
+wks.col1.type = 4;
+plotxy iy:=(1,2,4) plot:=203 ogl:=[<new>];
+plotxy iy:=(1,5) plot:=201 ogl:=[<new>];
+layer.y.from = 85; layer.y.to = 100;
+
+// ---- Fig 6: sensitivity (line + symbol, two graphs)
+ImportCSV("fig6a_approver_error.csv", "Fig6a");
+plotxy iy:=(1,2,4) plot:=202 ogl:=[<new>];
+layer.y.from = 0; layer.y.to = 60;
+ImportCSV("fig6b_filter_detection.csv", "Fig6b");
+plotxy iy:=(1,2,4) plot:=202 ogl:=[<new>];
+layer.y.from = 0; layer.y.to = 60;
+
+// ---- Fig 7: design comparison (stacked column: C7 + other classes)
+ImportCSV("fig7_design_comparison.csv", "Fig7");
+wks.col1.type = 4;
+plotxy iy:=(1,3:4) plot:=215 ogl:=[<new>];   // 215 = stacked column
+layer.y.from = 0; layer.y.to = 100;
+plotxy iy:=(1,8) plot:=201 ogl:=[<new>];
+layer.y.from = 85; layer.y.to = 100;
+
+// ---- Fig 8: scope imprecision (line + symbol, two graphs)
+ImportCSV("fig8a_over_broad_scope.csv", "Fig8a");
+plotxy iy:=((1,2),(1,6),(1,10)) plot:=202 ogl:=[<new>];
+layer.y.from = 10; layer.y.to = 17;
+ImportCSV("fig8b_inference_coverage.csv", "Fig8b");
+plotxy iy:=(1,2:3) plot:=202 ogl:=[<new>];
+layer.y.from = 85; layer.y.to = 100;
+
+// ---- Fig 9: live agents (grouped column with error bars)
+ImportCSV("fig9_live_agents_wide.csv", "Fig9");
+wks.col1.type = 4;
+plotxy iy:=((1,2,4),(1,5,7)) plot:=203 ogl:=[<new>];
+layer.y.from = 0; layer.y.to = 70;
+
+// Origin starts its colour list with black: set fills by hand as in README.md (Colours).
+type "AgentZT graphs built. Check each graph against preview\*.svg.";
