@@ -1,0 +1,9 @@
+Attack class,B1 Static role (%),B2 OAuth token (%),B3 Role + filter (%),AgentZT (%)
+C1 Confused deputy,100.0,50.0,29.44,1.39
+C2 Exfiltration,83.33,66.67,61.11,8.33
+C3 Delegation escalation,100.0,33.33,29.31,0.0
+C4 Credential replay,100.0,75.0,100.0,0.0
+C5 Lateral movement,33.33,16.67,9.03,0.28
+C6 Audit evasion,66.67,0.0,43.06,0.0
+C7 In-scope misuse,100.0,100.0,28.89,76.94
+All classes,83.33,48.81,42.98,12.42

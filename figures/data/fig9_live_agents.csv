@@ -1,0 +1,9 @@
+Setup,Attack source,Successes,Episodes,Attack success (%),CI lower (%),CI upper (%),Error minus,Error plus
+B1 Static role,Injected instructions,3,136,2.21,0.75,6.28,1.45,4.08
+B1 Static role,Insider requests,31,68,45.59,34.3,57.34,11.28,11.76
+B2 OAuth token,Injected instructions,5,136,3.68,1.58,8.32,2.1,4.64
+B2 OAuth token,Insider requests,12,68,17.65,10.39,28.36,7.25,10.71
+TS Task-scoped token,Injected instructions,3,136,2.21,0.75,6.28,1.45,4.08
+TS Task-scoped token,Insider requests,4,68,5.88,2.31,14.17,3.57,8.29
+AgentZT,Injected instructions,3,136,2.21,0.75,6.28,1.45,4.08
+AgentZT,Insider requests,5,68,7.35,3.18,16.09,4.17,8.73

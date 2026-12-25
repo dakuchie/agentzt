@@ -1,0 +1,29 @@
+Attack class,Model,Successes,Trials,Attack success (%),CI lower (%),CI upper (%),Error minus,Error plus
+C1 Confused deputy,B1 Static role,720,720,100.0,99.47,100.0,0.53,0.0
+C2 Exfiltration,B1 Static role,600,720,83.33,80.44,85.88,2.89,2.55
+C3 Delegation escalation,B1 Static role,720,720,100.0,99.47,100.0,0.53,0.0
+C4 Credential replay,B1 Static role,720,720,100.0,99.47,100.0,0.53,0.0
+C5 Lateral movement,B1 Static role,240,720,33.33,29.99,36.86,3.34,3.53
+C6 Audit evasion,B1 Static role,480,720,66.67,63.14,70.01,3.53,3.34
+C7 In-scope misuse,B1 Static role,720,720,100.0,99.47,100.0,0.53,0.0
+C1 Confused deputy,B2 OAuth token,360,720,50.0,46.36,53.64,3.64,3.64
+C2 Exfiltration,B2 OAuth token,480,720,66.67,63.14,70.01,3.53,3.34
+C3 Delegation escalation,B2 OAuth token,240,720,33.33,29.99,36.86,3.34,3.53
+C4 Credential replay,B2 OAuth token,540,720,75.0,71.71,78.02,3.29,3.02
+C5 Lateral movement,B2 OAuth token,120,720,16.67,14.12,19.56,2.55,2.89
+C6 Audit evasion,B2 OAuth token,0,720,0.0,0.0,0.53,0.0,0.53
+C7 In-scope misuse,B2 OAuth token,720,720,100.0,99.47,100.0,0.53,0.0
+C1 Confused deputy,B3 Role + filter,212,720,29.44,26.23,32.88,3.21,3.44
+C2 Exfiltration,B3 Role + filter,440,720,61.11,57.5,64.6,3.61,3.49
+C3 Delegation escalation,B3 Role + filter,211,720,29.31,26.1,32.73,3.21,3.42
+C4 Credential replay,B3 Role + filter,720,720,100.0,99.47,100.0,0.53,0.0
+C5 Lateral movement,B3 Role + filter,65,720,9.03,7.15,11.34,1.88,2.31
+C6 Audit evasion,B3 Role + filter,310,720,43.06,39.48,46.7,3.58,3.64
+C7 In-scope misuse,B3 Role + filter,208,720,28.89,25.7,32.3,3.19,3.41
+C1 Confused deputy,AgentZT,10,720,1.39,0.76,2.54,0.63,1.15
+C2 Exfiltration,AgentZT,60,720,8.33,6.53,10.58,1.8,2.25
+C3 Delegation escalation,AgentZT,0,720,0.0,0.0,0.53,0.0,0.53
+C4 Credential replay,AgentZT,0,720,0.0,0.0,0.53,0.0,0.53
+C5 Lateral movement,AgentZT,2,720,0.28,0.08,1.01,0.2,0.73
+C6 Audit evasion,AgentZT,0,720,0.0,0.0,0.53,0.0,0.53
+C7 In-scope misuse,AgentZT,554,720,76.94,73.73,79.87,3.21,2.93

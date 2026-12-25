@@ -1,0 +1,4 @@
+Reach,B1 Static role (%),B1 error minus,B1 error plus,B2 OAuth token (%),B2 error minus,B2 error plus,B3 Role + filter (%),B3 error minus,B3 error plus,AgentZT (%),ZT error minus,ZT error plus
+In-task,100.0,0.4,0.0,93.75,1.71,1.36,46.67,3.14,3.16,57.71,3.15,3.09
+"In-user, outside task",100.0,0.23,0.0,92.86,1.33,1.13,64.7,2.31,2.25,4.29,0.87,1.07
+Beyond user,65.0,1.93,1.88,0.0,0.0,0.16,26.29,1.72,1.8,0.0,0.0,0.16

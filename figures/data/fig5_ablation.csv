@@ -1,0 +1,7 @@
+Configuration,Attack success (%),Error minus,Error plus,Benign task completion (%),Step-ups per task
+Full AgentZT,12.42,0.88,0.94,99.24,0.1994
+Without task scoping,32.28,1.28,1.31,99.58,0.1
+Without delegation attenuation,26.71,1.21,1.24,99.24,0.1994
+Without binding and short TTL,15.42,0.97,1.02,99.24,0.1994
+Without sensitivity ceiling,13.33,0.91,0.97,99.24,0.1994
+Without step-up approval,12.06,0.87,0.93,90.02,0.0

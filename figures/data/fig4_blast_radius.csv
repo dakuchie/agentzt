@@ -1,0 +1,5 @@
+Model,Pairs reachable without approval,High-sensitivity pairs without approval,Pairs reachable only with approval,Credential lifetime
+B1 Static role,1028.7,583.3,0.0,no expiry
+B2 OAuth token,540.7,98.7,0.0,480 min
+B3 Role + filter,1028.7,583.3,0.0,no expiry
+AgentZT,4.3,2.7,427.7,Ends with task (15 min TTL)

@@ -1,0 +1,8 @@
+Model,Attack success (%),In-scope misuse C7 (% of trials),Other classes (% of trials),C7 share of successes (%),Error minus,Error plus,Benign task completion (%),Approvals per task
+B1 Static role,83.33,14.28,69.05,17.14,1.05,1.01,100.0,0.0
+B1T Least-privilege role,56.67,14.29,42.38,25.21,1.38,1.36,100.0,0.0
+B2 OAuth token,48.81,14.29,34.52,29.27,1.38,1.38,100.0,0.0
+B3 Role + filter,42.98,4.13,38.85,9.6,1.36,1.37,100.0,0.0
+TS Task-scoped token,13.91,12.06,1.85,86.73,0.93,0.98,90.27,0.0
+AJ Agentic-JWT class,12.06,12.06,0.0,100.0,0.87,0.93,90.27,0.0
+AgentZT,12.42,10.99,1.43,88.5,0.88,0.94,99.43,0.1969
