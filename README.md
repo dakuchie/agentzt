@@ -1,6 +1,6 @@
 # AgentZT: task-scoped identity and authorization for AI agents
 
-Code and data for the paper *Zero Trust for Autonomous Agents: Task-Scoped Identity and Authorization for AI Agents in Federal Cloud Environments* (David Akuchie, Seneca College, Toronto).
+Code and data for the paper *Zero Trust for Autonomous Agents: Task-Scoped Identity and Authorization for AI Agents in Federal Cloud Environments* (David O. Akuchie, Seneca Polytechnic, Toronto).
 
 AgentZT binds each agent's authority to the task a human approved. It issues short-lived, sender-constrained, task-scoped credentials by token exchange (RFC 8693), checks every tool call at a policy decision point, attenuates delegation (depth at most 2), asks for step-up approval on high-impact actions, and writes a hash-chained audit log.
 
