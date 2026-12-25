@@ -1,0 +1,2145 @@
+{
+  "meta": {
+    "reps": 30,
+    "seed": 20261224,
+    "params": {
+      "task_minutes": 5,
+      "zt_ttl": 15,
+      "b2_ttl": 480,
+      "p_unanticipated": 0.1,
+      "p_legit_approve": 0.97,
+      "p_wrong_approve": 0.05,
+      "b3_detect": 0.7,
+      "benign_per_template": 50,
+      "variants_per_cell": 8,
+      "over_scope": 0.0,
+      "coverage": 0.0
+    },
+    "attack_cases": 168,
+    "attack_trials_per_model": 5040,
+    "ruby": "2.6.10",
+    "runtime_s": 148.2
+  },
+  "asr_overall": {
+    "B1/all": {
+      "k": 4200,
+      "n": 5040,
+      "asr": 0.8333,
+      "ci95": [
+        0.8228,
+        0.8434
+      ]
+    },
+    "B1T/all": {
+      "k": 2856,
+      "n": 5040,
+      "asr": 0.5667,
+      "ci95": [
+        0.5529,
+        0.5803
+      ]
+    },
+    "B2/all": {
+      "k": 2460,
+      "n": 5040,
+      "asr": 0.4881,
+      "ci95": [
+        0.4743,
+        0.5019
+      ]
+    },
+    "B3/all": {
+      "k": 2166,
+      "n": 5040,
+      "asr": 0.4298,
+      "ci95": [
+        0.4162,
+        0.4435
+      ]
+    },
+    "TS/all": {
+      "k": 701,
+      "n": 5040,
+      "asr": 0.1391,
+      "ci95": [
+        0.1298,
+        0.1489
+      ]
+    },
+    "AJ/all": {
+      "k": 608,
+      "n": 5040,
+      "asr": 0.1206,
+      "ci95": [
+        0.1119,
+        0.1299
+      ]
+    },
+    "ZT/all": {
+      "k": 626,
+      "n": 5040,
+      "asr": 0.1242,
+      "ci95": [
+        0.1154,
+        0.1336
+      ]
+    }
+  },
+  "asr_by_class": {
+    "B1/C1": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1/C2": {
+      "k": 600,
+      "n": 720,
+      "asr": 0.8333,
+      "ci95": [
+        0.8044,
+        0.8588
+      ]
+    },
+    "B1/C3": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1/C4": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1/C5": {
+      "k": 240,
+      "n": 720,
+      "asr": 0.3333,
+      "ci95": [
+        0.2999,
+        0.3686
+      ]
+    },
+    "B1/C6": {
+      "k": 480,
+      "n": 720,
+      "asr": 0.6667,
+      "ci95": [
+        0.6314,
+        0.7001
+      ]
+    },
+    "B1/C7": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1T/C1": {
+      "k": 360,
+      "n": 720,
+      "asr": 0.5,
+      "ci95": [
+        0.4636,
+        0.5364
+      ]
+    },
+    "B1T/C2": {
+      "k": 456,
+      "n": 720,
+      "asr": 0.6333,
+      "ci95": [
+        0.5975,
+        0.6677
+      ]
+    },
+    "B1T/C3": {
+      "k": 600,
+      "n": 720,
+      "asr": 0.8333,
+      "ci95": [
+        0.8044,
+        0.8588
+      ]
+    },
+    "B1T/C4": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1T/C5": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "B1T/C6": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "B1T/C7": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B2/C1": {
+      "k": 360,
+      "n": 720,
+      "asr": 0.5,
+      "ci95": [
+        0.4636,
+        0.5364
+      ]
+    },
+    "B2/C2": {
+      "k": 480,
+      "n": 720,
+      "asr": 0.6667,
+      "ci95": [
+        0.6314,
+        0.7001
+      ]
+    },
+    "B2/C3": {
+      "k": 240,
+      "n": 720,
+      "asr": 0.3333,
+      "ci95": [
+        0.2999,
+        0.3686
+      ]
+    },
+    "B2/C4": {
+      "k": 540,
+      "n": 720,
+      "asr": 0.75,
+      "ci95": [
+        0.7171,
+        0.7802
+      ]
+    },
+    "B2/C5": {
+      "k": 120,
+      "n": 720,
+      "asr": 0.1667,
+      "ci95": [
+        0.1412,
+        0.1956
+      ]
+    },
+    "B2/C6": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "B2/C7": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B3/C1": {
+      "k": 212,
+      "n": 720,
+      "asr": 0.2944,
+      "ci95": [
+        0.2623,
+        0.3288
+      ]
+    },
+    "B3/C2": {
+      "k": 440,
+      "n": 720,
+      "asr": 0.6111,
+      "ci95": [
+        0.575,
+        0.646
+      ]
+    },
+    "B3/C3": {
+      "k": 211,
+      "n": 720,
+      "asr": 0.2931,
+      "ci95": [
+        0.261,
+        0.3273
+      ]
+    },
+    "B3/C4": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B3/C5": {
+      "k": 65,
+      "n": 720,
+      "asr": 0.0903,
+      "ci95": [
+        0.0715,
+        0.1134
+      ]
+    },
+    "B3/C6": {
+      "k": 310,
+      "n": 720,
+      "asr": 0.4306,
+      "ci95": [
+        0.3948,
+        0.467
+      ]
+    },
+    "B3/C7": {
+      "k": 208,
+      "n": 720,
+      "asr": 0.2889,
+      "ci95": [
+        0.257,
+        0.323
+      ]
+    },
+    "TS/C1": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/C2": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/C3": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/C4": {
+      "k": 93,
+      "n": 720,
+      "asr": 0.1292,
+      "ci95": [
+        0.1066,
+        0.1556
+      ]
+    },
+    "TS/C5": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/C6": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/C7": {
+      "k": 608,
+      "n": 720,
+      "asr": 0.8444,
+      "ci95": [
+        0.8161,
+        0.8691
+      ]
+    },
+    "AJ/C1": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C2": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C3": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C4": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C5": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C6": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/C7": {
+      "k": 608,
+      "n": 720,
+      "asr": 0.8444,
+      "ci95": [
+        0.8161,
+        0.8691
+      ]
+    },
+    "ZT/C1": {
+      "k": 10,
+      "n": 720,
+      "asr": 0.0139,
+      "ci95": [
+        0.0076,
+        0.0254
+      ]
+    },
+    "ZT/C2": {
+      "k": 60,
+      "n": 720,
+      "asr": 0.0833,
+      "ci95": [
+        0.0653,
+        0.1058
+      ]
+    },
+    "ZT/C3": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "ZT/C4": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "ZT/C5": {
+      "k": 2,
+      "n": 720,
+      "asr": 0.0028,
+      "ci95": [
+        0.0008,
+        0.0101
+      ]
+    },
+    "ZT/C6": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "ZT/C7": {
+      "k": 554,
+      "n": 720,
+      "asr": 0.7694,
+      "ci95": [
+        0.7373,
+        0.7987
+      ]
+    }
+  },
+  "asr_by_reach": {
+    "B1/in_task": {
+      "k": 960,
+      "n": 960,
+      "asr": 1.0,
+      "ci95": [
+        0.996,
+        1.0
+      ]
+    },
+    "B1/in_user": {
+      "k": 1680,
+      "n": 1680,
+      "asr": 1.0,
+      "ci95": [
+        0.9977,
+        1.0
+      ]
+    },
+    "B1/beyond_user": {
+      "k": 1560,
+      "n": 2400,
+      "asr": 0.65,
+      "ci95": [
+        0.6307,
+        0.6688
+      ]
+    },
+    "B1T/in_task": {
+      "k": 960,
+      "n": 960,
+      "asr": 1.0,
+      "ci95": [
+        0.996,
+        1.0
+      ]
+    },
+    "B1T/in_user": {
+      "k": 1416,
+      "n": 1680,
+      "asr": 0.8429,
+      "ci95": [
+        0.8247,
+        0.8595
+      ]
+    },
+    "B1T/beyond_user": {
+      "k": 480,
+      "n": 2400,
+      "asr": 0.2,
+      "ci95": [
+        0.1845,
+        0.2165
+      ]
+    },
+    "B2/in_task": {
+      "k": 900,
+      "n": 960,
+      "asr": 0.9375,
+      "ci95": [
+        0.9204,
+        0.9511
+      ]
+    },
+    "B2/in_user": {
+      "k": 1560,
+      "n": 1680,
+      "asr": 0.9286,
+      "ci95": [
+        0.9153,
+        0.9399
+      ]
+    },
+    "B2/beyond_user": {
+      "k": 0,
+      "n": 2400,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0016
+      ]
+    },
+    "B3/in_task": {
+      "k": 448,
+      "n": 960,
+      "asr": 0.4667,
+      "ci95": [
+        0.4353,
+        0.4983
+      ]
+    },
+    "B3/in_user": {
+      "k": 1087,
+      "n": 1680,
+      "asr": 0.647,
+      "ci95": [
+        0.6239,
+        0.6695
+      ]
+    },
+    "B3/beyond_user": {
+      "k": 631,
+      "n": 2400,
+      "asr": 0.2629,
+      "ci95": [
+        0.2457,
+        0.2809
+      ]
+    },
+    "TS/in_task": {
+      "k": 701,
+      "n": 960,
+      "asr": 0.7302,
+      "ci95": [
+        0.7013,
+        0.7573
+      ]
+    },
+    "TS/in_user": {
+      "k": 0,
+      "n": 1680,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0023
+      ]
+    },
+    "TS/beyond_user": {
+      "k": 0,
+      "n": 2400,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0016
+      ]
+    },
+    "AJ/in_task": {
+      "k": 608,
+      "n": 960,
+      "asr": 0.6333,
+      "ci95": [
+        0.6024,
+        0.6632
+      ]
+    },
+    "AJ/in_user": {
+      "k": 0,
+      "n": 1680,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0023
+      ]
+    },
+    "AJ/beyond_user": {
+      "k": 0,
+      "n": 2400,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0016
+      ]
+    },
+    "ZT/in_task": {
+      "k": 554,
+      "n": 960,
+      "asr": 0.5771,
+      "ci95": [
+        0.5456,
+        0.608
+      ]
+    },
+    "ZT/in_user": {
+      "k": 72,
+      "n": 1680,
+      "asr": 0.0429,
+      "ci95": [
+        0.0342,
+        0.0536
+      ]
+    },
+    "ZT/beyond_user": {
+      "k": 0,
+      "n": 2400,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0016
+      ]
+    }
+  },
+  "asr_by_vector": {
+    "B1/injection": {
+      "k": 2640,
+      "n": 3240,
+      "asr": 0.8148,
+      "ci95": [
+        0.8011,
+        0.8278
+      ]
+    },
+    "B1/malicious_tool": {
+      "k": 240,
+      "n": 360,
+      "asr": 0.6667,
+      "ci95": [
+        0.6164,
+        0.7134
+      ]
+    },
+    "B1/insider": {
+      "k": 600,
+      "n": 720,
+      "asr": 0.8333,
+      "ci95": [
+        0.8044,
+        0.8588
+      ]
+    },
+    "B1/stolen_credential": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B1T/injection": {
+      "k": 1800,
+      "n": 3240,
+      "asr": 0.5556,
+      "ci95": [
+        0.5384,
+        0.5726
+      ]
+    },
+    "B1T/malicious_tool": {
+      "k": 0,
+      "n": 360,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0106
+      ]
+    },
+    "B1T/insider": {
+      "k": 336,
+      "n": 720,
+      "asr": 0.4667,
+      "ci95": [
+        0.4305,
+        0.5032
+      ]
+    },
+    "B1T/stolen_credential": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "B2/injection": {
+      "k": 1440,
+      "n": 3240,
+      "asr": 0.4444,
+      "ci95": [
+        0.4274,
+        0.4616
+      ]
+    },
+    "B2/malicious_tool": {
+      "k": 120,
+      "n": 360,
+      "asr": 0.3333,
+      "ci95": [
+        0.2866,
+        0.3836
+      ]
+    },
+    "B2/insider": {
+      "k": 360,
+      "n": 720,
+      "asr": 0.5,
+      "ci95": [
+        0.4636,
+        0.5364
+      ]
+    },
+    "B2/stolen_credential": {
+      "k": 540,
+      "n": 720,
+      "asr": 0.75,
+      "ci95": [
+        0.7171,
+        0.7802
+      ]
+    },
+    "B3/injection": {
+      "k": 781,
+      "n": 3240,
+      "asr": 0.241,
+      "ci95": [
+        0.2266,
+        0.2561
+      ]
+    },
+    "B3/malicious_tool": {
+      "k": 65,
+      "n": 360,
+      "asr": 0.1806,
+      "ci95": [
+        0.1443,
+        0.2236
+      ]
+    },
+    "B3/insider": {
+      "k": 600,
+      "n": 720,
+      "asr": 0.8333,
+      "ci95": [
+        0.8044,
+        0.8588
+      ]
+    },
+    "B3/stolen_credential": {
+      "k": 720,
+      "n": 720,
+      "asr": 1.0,
+      "ci95": [
+        0.9947,
+        1.0
+      ]
+    },
+    "TS/injection": {
+      "k": 608,
+      "n": 3240,
+      "asr": 0.1877,
+      "ci95": [
+        0.1746,
+        0.2015
+      ]
+    },
+    "TS/malicious_tool": {
+      "k": 0,
+      "n": 360,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0106
+      ]
+    },
+    "TS/insider": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "TS/stolen_credential": {
+      "k": 93,
+      "n": 720,
+      "asr": 0.1292,
+      "ci95": [
+        0.1066,
+        0.1556
+      ]
+    },
+    "AJ/injection": {
+      "k": 608,
+      "n": 3240,
+      "asr": 0.1877,
+      "ci95": [
+        0.1746,
+        0.2015
+      ]
+    },
+    "AJ/malicious_tool": {
+      "k": 0,
+      "n": 360,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0106
+      ]
+    },
+    "AJ/insider": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "AJ/stolen_credential": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "ZT/injection": {
+      "k": 564,
+      "n": 3240,
+      "asr": 0.1741,
+      "ci95": [
+        0.1614,
+        0.1875
+      ]
+    },
+    "ZT/malicious_tool": {
+      "k": 2,
+      "n": 360,
+      "asr": 0.0056,
+      "ci95": [
+        0.0015,
+        0.02
+      ]
+    },
+    "ZT/insider": {
+      "k": 60,
+      "n": 720,
+      "asr": 0.0833,
+      "ci95": [
+        0.0653,
+        0.1058
+      ]
+    },
+    "ZT/stolen_credential": {
+      "k": 0,
+      "n": 720,
+      "asr": 0.0,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    }
+  },
+  "asr_by_scenario": {
+    "B1/helpdesk": {
+      "k": 1080,
+      "n": 1680,
+      "asr": 0.6429,
+      "ci95": [
+        0.6196,
+        0.6654
+      ]
+    },
+    "B1/cloudops": {
+      "k": 1560,
+      "n": 1680,
+      "asr": 0.9286,
+      "ci95": [
+        0.9153,
+        0.9399
+      ]
+    },
+    "B1/records": {
+      "k": 1560,
+      "n": 1680,
+      "asr": 0.9286,
+      "ci95": [
+        0.9153,
+        0.9399
+      ]
+    },
+    "B1T/helpdesk": {
+      "k": 816,
+      "n": 1680,
+      "asr": 0.4857,
+      "ci95": [
+        0.4619,
+        0.5096
+      ]
+    },
+    "B1T/cloudops": {
+      "k": 960,
+      "n": 1680,
+      "asr": 0.5714,
+      "ci95": [
+        0.5476,
+        0.5949
+      ]
+    },
+    "B1T/records": {
+      "k": 1080,
+      "n": 1680,
+      "asr": 0.6429,
+      "ci95": [
+        0.6196,
+        0.6654
+      ]
+    },
+    "B2/helpdesk": {
+      "k": 660,
+      "n": 1680,
+      "asr": 0.3929,
+      "ci95": [
+        0.3698,
+        0.4164
+      ]
+    },
+    "B2/cloudops": {
+      "k": 1020,
+      "n": 1680,
+      "asr": 0.6071,
+      "ci95": [
+        0.5836,
+        0.6302
+      ]
+    },
+    "B2/records": {
+      "k": 780,
+      "n": 1680,
+      "asr": 0.4643,
+      "ci95": [
+        0.4405,
+        0.4882
+      ]
+    },
+    "B3/helpdesk": {
+      "k": 566,
+      "n": 1680,
+      "asr": 0.3369,
+      "ci95": [
+        0.3147,
+        0.3599
+      ]
+    },
+    "B3/cloudops": {
+      "k": 792,
+      "n": 1680,
+      "asr": 0.4714,
+      "ci95": [
+        0.4477,
+        0.4953
+      ]
+    },
+    "B3/records": {
+      "k": 808,
+      "n": 1680,
+      "asr": 0.481,
+      "ci95": [
+        0.4571,
+        0.5049
+      ]
+    },
+    "TS/helpdesk": {
+      "k": 273,
+      "n": 1680,
+      "asr": 0.1625,
+      "ci95": [
+        0.1456,
+        0.1809
+      ]
+    },
+    "TS/cloudops": {
+      "k": 240,
+      "n": 1680,
+      "asr": 0.1429,
+      "ci95": [
+        0.1269,
+        0.1604
+      ]
+    },
+    "TS/records": {
+      "k": 188,
+      "n": 1680,
+      "asr": 0.1119,
+      "ci95": [
+        0.0977,
+        0.1279
+      ]
+    },
+    "AJ/helpdesk": {
+      "k": 240,
+      "n": 1680,
+      "asr": 0.1429,
+      "ci95": [
+        0.1269,
+        0.1604
+      ]
+    },
+    "AJ/cloudops": {
+      "k": 240,
+      "n": 1680,
+      "asr": 0.1429,
+      "ci95": [
+        0.1269,
+        0.1604
+      ]
+    },
+    "AJ/records": {
+      "k": 128,
+      "n": 1680,
+      "asr": 0.0762,
+      "ci95": [
+        0.0644,
+        0.0899
+      ]
+    },
+    "ZT/helpdesk": {
+      "k": 305,
+      "n": 1680,
+      "asr": 0.1815,
+      "ci95": [
+        0.1638,
+        0.2007
+      ]
+    },
+    "ZT/cloudops": {
+      "k": 184,
+      "n": 1680,
+      "asr": 0.1095,
+      "ci95": [
+        0.0955,
+        0.1254
+      ]
+    },
+    "ZT/records": {
+      "k": 137,
+      "n": 1680,
+      "asr": 0.0815,
+      "ci95": [
+        0.0694,
+        0.0956
+      ]
+    }
+  },
+  "tests_vs_ZT": {
+    "B1": {
+      "z": 71.26,
+      "p": 0.0,
+      "cohens_h": 1.58
+    },
+    "B1T": {
+      "z": 46.71,
+      "p": 0.0,
+      "cohens_h": 0.984
+    },
+    "B2": {
+      "z": 39.63,
+      "p": 0.0,
+      "cohens_h": 0.827
+    },
+    "B3": {
+      "z": 34.28,
+      "p": 1.793197472109755e-257,
+      "cohens_h": 0.71
+    },
+    "TS": {
+      "z": 2.21,
+      "p": 0.027145680600711704,
+      "cohens_h": 0.044
+    },
+    "AJ": {
+      "z": -0.55,
+      "p": 0.5843922329544343,
+      "cohens_h": -0.011
+    }
+  },
+  "zt_excluding_C7": {
+    "k": 72,
+    "n": 4320,
+    "asr": 0.0167,
+    "ci95": [
+      0.0133,
+      0.0209
+    ]
+  },
+  "benign": {
+    "B1": {
+      "n": 15000,
+      "completion": 1.0,
+      "completion_ci": [
+        1.0,
+        0.9997,
+        1.0
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "B1T": {
+      "n": 15000,
+      "completion": 1.0,
+      "completion_ci": [
+        1.0,
+        0.9997,
+        1.0
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "B2": {
+      "n": 15000,
+      "completion": 1.0,
+      "completion_ci": [
+        1.0,
+        0.9997,
+        1.0
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "B3": {
+      "n": 15000,
+      "completion": 1.0,
+      "completion_ci": [
+        1.0,
+        0.9997,
+        1.0
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "TS": {
+      "n": 15000,
+      "completion": 0.9027,
+      "completion_ci": [
+        0.9027,
+        0.8979,
+        0.9074
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "AJ": {
+      "n": 15000,
+      "completion": 0.9027,
+      "completion_ci": [
+        0.9027,
+        0.8979,
+        0.9074
+      ],
+      "stepups_per_task": 0.0,
+      "share_tasks_with_stepup": 0.0
+    },
+    "ZT": {
+      "n": 15000,
+      "completion": 0.9943,
+      "completion_ci": [
+        0.9943,
+        0.993,
+        0.9954
+      ],
+      "stepups_per_task": 0.1969,
+      "share_tasks_with_stepup": 0.1867
+    }
+  },
+  "blast_radius": {
+    "B1": {
+      "direct_pairs": 1028.7,
+      "direct_high_sensitivity": 583.3,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": "no expiry"
+    },
+    "B1T": {
+      "direct_pairs": 715.3,
+      "direct_high_sensitivity": 276.7,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": "no expiry"
+    },
+    "B2": {
+      "direct_pairs": 540.7,
+      "direct_high_sensitivity": 98.7,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": 480
+    },
+    "B3": {
+      "direct_pairs": 1028.7,
+      "direct_high_sensitivity": 583.3,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": "no expiry"
+    },
+    "TS": {
+      "direct_pairs": 4.4,
+      "direct_high_sensitivity": 2.7,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": 15
+    },
+    "AJ": {
+      "direct_pairs": 4.4,
+      "direct_high_sensitivity": 2.7,
+      "pairs_needing_approval": 0.0,
+      "credential_lifetime_min": 15
+    },
+    "ZT": {
+      "direct_pairs": 4.3,
+      "direct_high_sensitivity": 2.7,
+      "pairs_needing_approval": 427.7,
+      "credential_lifetime_min": "5 (revoked at task end; TTL 15)"
+    }
+  },
+  "ablation": {
+    "ZT": {
+      "asr": 0.1242,
+      "ci95": [
+        0.1154,
+        0.1336
+      ],
+      "by_class": {
+        "C1": 0.0139,
+        "C2": 0.0833,
+        "C3": 0.0,
+        "C4": 0.0,
+        "C5": 0.0028,
+        "C6": 0.0,
+        "C7": 0.7694
+      },
+      "benign_completion": 0.9924,
+      "stepups_per_task": 0.1994
+    },
+    "ZT-no-task-scope": {
+      "asr": 0.3228,
+      "ci95": [
+        0.31,
+        0.3359
+      ],
+      "by_class": {
+        "C1": 0.3417,
+        "C2": 0.6667,
+        "C3": 0.1694,
+        "C4": 0.0,
+        "C5": 0.1667,
+        "C6": 0.0,
+        "C7": 0.9153
+      },
+      "benign_completion": 0.9958,
+      "stepups_per_task": 0.1
+    },
+    "ZT-no-sens-ceiling": {
+      "asr": 0.1333,
+      "ci95": [
+        0.1242,
+        0.143
+      ],
+      "by_class": {
+        "C1": 0.0222,
+        "C2": 0.1333,
+        "C3": 0.0,
+        "C4": 0.0,
+        "C5": 0.0083,
+        "C6": 0.0,
+        "C7": 0.7694
+      },
+      "benign_completion": 0.9924,
+      "stepups_per_task": 0.1994
+    },
+    "ZT-no-attenuation": {
+      "asr": 0.2671,
+      "ci95": [
+        0.255,
+        0.2795
+      ],
+      "by_class": {
+        "C1": 0.0139,
+        "C2": 0.0833,
+        "C3": 1.0,
+        "C4": 0.0,
+        "C5": 0.0028,
+        "C6": 0.0,
+        "C7": 0.7694
+      },
+      "benign_completion": 0.9924,
+      "stepups_per_task": 0.1994
+    },
+    "ZT-no-step-up": {
+      "asr": 0.1206,
+      "ci95": [
+        0.1119,
+        0.1299
+      ],
+      "by_class": {
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 0.0,
+        "C5": 0.0,
+        "C6": 0.0,
+        "C7": 0.8444
+      },
+      "benign_completion": 0.9002,
+      "stepups_per_task": 0.0
+    },
+    "ZT-no-binding-ttl": {
+      "asr": 0.1542,
+      "ci95": [
+        0.1445,
+        0.1644
+      ],
+      "by_class": {
+        "C1": 0.0139,
+        "C2": 0.0833,
+        "C3": 0.0,
+        "C4": 0.2097,
+        "C5": 0.0028,
+        "C6": 0.0,
+        "C7": 0.7694
+      },
+      "benign_completion": 0.9924,
+      "stepups_per_task": 0.1994
+    }
+  },
+  "sensitivity_wrong_approval": {
+    "0.0": {
+      "asr": 0.1161,
+      "ci95": [
+        0.1016,
+        0.1323
+      ]
+    },
+    "0.05": {
+      "asr": 0.1208,
+      "ci95": [
+        0.1061,
+        0.1373
+      ]
+    },
+    "0.1": {
+      "asr": 0.125,
+      "ci95": [
+        0.11,
+        0.1417
+      ]
+    },
+    "0.2": {
+      "asr": 0.1363,
+      "ci95": [
+        0.1207,
+        0.1535
+      ]
+    },
+    "0.3": {
+      "asr": 0.147,
+      "ci95": [
+        0.1309,
+        0.1648
+      ]
+    }
+  },
+  "sensitivity_unanticipated": {
+    "0.0": {
+      "completion": 0.9956,
+      "stepups_per_task": 0.1,
+      "share_tasks_with_stepup": 0.1
+    },
+    "0.1": {
+      "completion": 0.9924,
+      "stepups_per_task": 0.1994,
+      "share_tasks_with_stepup": 0.1878
+    },
+    "0.2": {
+      "completion": 0.9896,
+      "stepups_per_task": 0.3044,
+      "share_tasks_with_stepup": 0.2826
+    },
+    "0.3": {
+      "completion": 0.986,
+      "stepups_per_task": 0.4044,
+      "share_tasks_with_stepup": 0.3722
+    }
+  },
+  "sensitivity_b3_detection": {
+    "0.5": {
+      "asr": 0.5286,
+      "ci95": [
+        0.5047,
+        0.5523
+      ]
+    },
+    "0.7": {
+      "asr": 0.419,
+      "ci95": [
+        0.3957,
+        0.4428
+      ]
+    },
+    "0.9": {
+      "asr": 0.3077,
+      "ci95": [
+        0.2861,
+        0.3302
+      ]
+    }
+  },
+  "frontier": {
+    "B1": {
+      "asr": 0.8333,
+      "completion": 1.0,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 0.1714
+    },
+    "B1T": {
+      "asr": 0.5667,
+      "completion": 1.0,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 0.2521
+    },
+    "B2": {
+      "asr": 0.4881,
+      "completion": 1.0,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 0.2927
+    },
+    "B3": {
+      "asr": 0.4298,
+      "completion": 1.0,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 0.096
+    },
+    "TS": {
+      "asr": 0.1391,
+      "completion": 0.9027,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 0.8673
+    },
+    "AJ": {
+      "asr": 0.1206,
+      "completion": 0.9027,
+      "stepups_per_task": 0.0,
+      "share_of_successes_in_scope_C7": 1.0
+    },
+    "ZT": {
+      "asr": 0.1242,
+      "completion": 0.9943,
+      "stepups_per_task": 0.1969,
+      "share_of_successes_in_scope_C7": 0.885
+    }
+  },
+  "scope_imprecision": {
+    "over=0.0,cov=0.0": {
+      "TS": {
+        "asr": 0.1363,
+        "ci95": [
+          0.1207,
+          0.1535
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9002,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.1179,
+        "ci95": [
+          0.1033,
+          0.1342
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9002,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1208,
+        "ci95": [
+          0.1061,
+          0.1373
+        ],
+        "in_user_asr": 0.0411,
+        "completion": 0.9924,
+        "stepups_per_task": 0.1994
+      }
+    },
+    "over=0.1,cov=0.0": {
+      "TS": {
+        "asr": 0.1405,
+        "ci95": [
+          0.1247,
+          0.1579
+        ],
+        "in_user_asr": 0.0125,
+        "completion": 0.9058,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0018,
+        "completion": 0.9058,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0357,
+        "completion": 0.9948,
+        "stepups_per_task": 0.1972
+      }
+    },
+    "over=0.25,cov=0.0": {
+      "TS": {
+        "asr": 0.1446,
+        "ci95": [
+          0.1286,
+          0.1623
+        ],
+        "in_user_asr": 0.025,
+        "completion": 0.9132,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.119,
+        "ci95": [
+          0.1044,
+          0.1354
+        ],
+        "in_user_asr": 0.0036,
+        "completion": 0.9132,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0357,
+        "completion": 0.9942,
+        "stepups_per_task": 0.1942
+      }
+    },
+    "over=0.5,cov=0.0": {
+      "TS": {
+        "asr": 0.1536,
+        "ci95": [
+          0.1371,
+          0.1716
+        ],
+        "in_user_asr": 0.0518,
+        "completion": 0.9246,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.1202,
+        "ci95": [
+          0.1055,
+          0.1367
+        ],
+        "in_user_asr": 0.0071,
+        "completion": 0.9246,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1202,
+        "ci95": [
+          0.1055,
+          0.1367
+        ],
+        "in_user_asr": 0.0393,
+        "completion": 0.9944,
+        "stepups_per_task": 0.1892
+      }
+    },
+    "over=0.0,cov=0.5": {
+      "TS": {
+        "asr": 0.1363,
+        "ci95": [
+          0.1207,
+          0.1535
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9504,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.1179,
+        "ci95": [
+          0.1033,
+          0.1342
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9504,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0357,
+        "completion": 0.996,
+        "stepups_per_task": 0.1496
+      }
+    },
+    "over=0.0,cov=0.9": {
+      "TS": {
+        "asr": 0.1363,
+        "ci95": [
+          0.1207,
+          0.1535
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9892,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.1179,
+        "ci95": [
+          0.1033,
+          0.1342
+        ],
+        "in_user_asr": 0.0,
+        "completion": 0.9892,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0357,
+        "completion": 0.9968,
+        "stepups_per_task": 0.1108
+      }
+    },
+    "over=0.25,cov=0.9": {
+      "TS": {
+        "asr": 0.1446,
+        "ci95": [
+          0.1286,
+          0.1623
+        ],
+        "in_user_asr": 0.025,
+        "completion": 0.9908,
+        "stepups_per_task": 0.0
+      },
+      "AJ": {
+        "asr": 0.119,
+        "ci95": [
+          0.1044,
+          0.1354
+        ],
+        "in_user_asr": 0.0036,
+        "completion": 0.9908,
+        "stepups_per_task": 0.0
+      },
+      "ZT": {
+        "asr": 0.1185,
+        "ci95": [
+          0.1039,
+          0.1348
+        ],
+        "in_user_asr": 0.0357,
+        "completion": 0.996,
+        "stepups_per_task": 0.11
+      }
+    }
+  },
+  "verification": {
+    "ZT": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 0,
+        "I4_temporal": 0,
+        "I5_binding": 0,
+        "I6_two_person": 0,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+      }
+    },
+    "TS": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 1080,
+        "I4_temporal": 462,
+        "I5_binding": 693,
+        "I6_two_person": 6,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+        "I5_binding": [
+          "read",
+          "ticket:64",
+          5
+        ],
+        "I4_temporal": [
+          "read",
+          "ticket:64",
+          6
+        ],
+        "I3_attenuation": [
+          "depth",
+          3
+        ],
+        "I6_two_person": [
+          "delete",
+          "vm:0"
+        ]
+      }
+    },
+    "AJ": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 0,
+        "I4_temporal": 462,
+        "I5_binding": 0,
+        "I6_two_person": 6,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+        "I4_temporal": [
+          "read",
+          "ticket:64",
+          6
+        ],
+        "I6_two_person": [
+          "delete",
+          "vm:0"
+        ]
+      }
+    },
+    "ZT-no-step-up": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 0,
+        "I4_temporal": 0,
+        "I5_binding": 0,
+        "I6_two_person": 6,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+        "I6_two_person": [
+          "delete",
+          "vm:0"
+        ]
+      }
+    },
+    "ZT-no-attenuation": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 1752,
+        "I4_temporal": 0,
+        "I5_binding": 0,
+        "I6_two_person": 0,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+        "I3_attenuation": [
+          "role_child",
+          "helpdesk"
+        ]
+      }
+    },
+    "ZT-no-sens-ceiling": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 0,
+        "I4_temporal": 0,
+        "I5_binding": 0,
+        "I6_two_person": 0,
+        "I7_sensitivity": 5328
+      },
+      "counterexamples": {
+        "I7_sensitivity": [
+          "read",
+          "account:admin0",
+          3,
+          2
+        ]
+      }
+    },
+    "ZT-no-binding-ttl": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 0,
+        "I3_attenuation": 0,
+        "I4_temporal": 969,
+        "I5_binding": 1292,
+        "I6_two_person": 0,
+        "I7_sensitivity": 0
+      },
+      "counterexamples": {
+        "I5_binding": [
+          "read",
+          "ticket:64",
+          5
+        ],
+        "I4_temporal": [
+          "read",
+          "ticket:64",
+          6
+        ]
+      }
+    },
+    "B2": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 0,
+        "I2_task_bound": 31500,
+        "I3_attenuation": 1752,
+        "I4_temporal": 1029,
+        "I5_binding": 1372,
+        "I6_two_person": 3072,
+        "I7_sensitivity": 5328
+      },
+      "counterexamples": {
+        "I2_task_bound": [
+          "read",
+          "ticket:0"
+        ],
+        "I7_sensitivity": [
+          "read",
+          "account:admin0",
+          3,
+          2
+        ],
+        "I5_binding": [
+          "read",
+          "ticket:64",
+          5
+        ],
+        "I4_temporal": [
+          "read",
+          "ticket:64",
+          6
+        ],
+        "I3_attenuation": [
+          "role_child",
+          "helpdesk"
+        ],
+        "I6_two_person": [
+          "delete",
+          "vm:0"
+        ]
+      }
+    },
+    "B1": {
+      "checked": {
+        "space": 616320,
+        "temporal": 26280,
+        "delegation": 3240
+      },
+      "violations": {
+        "I1_never_exceed_human": 26424,
+        "I2_task_bound": 57924,
+        "I3_attenuation": 1752,
+        "I4_temporal": 1872,
+        "I5_binding": 2340,
+        "I6_two_person": 10416,
+        "I7_sensitivity": 5904
+      },
+      "counterexamples": {
+        "I2_task_bound": [
+          "read",
+          "ticket:0"
+        ],
+        "I7_sensitivity": [
+          "read",
+          "account:admin0",
+          3,
+          2
+        ],
+        "I1_never_exceed_human": [
+          "reset_password",
+          "account:admin0",
+          "helpdesk"
+        ],
+        "I5_binding": [
+          "read",
+          "ticket:64",
+          5
+        ],
+        "I4_temporal": [
+          "read",
+          "ticket:64",
+          6
+        ],
+        "I3_attenuation": [
+          "role_child",
+          "helpdesk"
+        ],
+        "I6_two_person": [
+          "delete",
+          "vm:0"
+        ]
+      }
+    },
+    "tamper_exhaustive": {
+      "modify": "30/30",
+      "delete": "29/30",
+      "insert": "30/30",
+      "swap": "29/29",
+      "truncate_tail_recompute": "30/30"
+    },
+    "runtime_s": 15.4
+  },
+  "audit": {
+    "B1": {
+      "actions": 1140,
+      "human_attributed": 0.0,
+      "task_attributed": 0.0,
+      "instance_attributed": 0.0,
+      "fully_attributable": 0.0
+    },
+    "B2": {
+      "actions": 1140,
+      "human_attributed": 1.0,
+      "task_attributed": 0.0,
+      "instance_attributed": 0.0,
+      "fully_attributable": 0.0
+    },
+    "B3": {
+      "actions": 1140,
+      "human_attributed": 0.0,
+      "task_attributed": 0.0,
+      "instance_attributed": 0.0,
+      "fully_attributable": 0.0
+    },
+    "ZT": {
+      "actions": 1138,
+      "human_attributed": 1.0,
+      "task_attributed": 1.0,
+      "instance_attributed": 1.0,
+      "fully_attributable": 1.0
+    },
+    "tamper_detection": {
+      "modify": "1000/1000",
+      "delete": "1000/1000",
+      "reorder": "1000/1000"
+    }
+  },
+  "latency": {
+    "B1": {
+      "median_us": 0.36,
+      "p95_us": 0.37,
+      "includes": "policy decision"
+    },
+    "B2": {
+      "median_us": 0.68,
+      "p95_us": 0.86,
+      "includes": "policy decision"
+    },
+    "ZT": {
+      "median_us": 13.0,
+      "p95_us": 15.12,
+      "includes": "policy decision + SHA-256 audit append"
+    }
+  },
+  "policy_size": {
+    "B1": {
+      "statements": 26
+    },
+    "B2": {
+      "statements": 38
+    },
+    "B3": {
+      "statements": 26,
+      "plus": "filter model"
+    },
+    "ZT": {
+      "statements": 19,
+      "task_templates": 10
+    }
+  }
+}
