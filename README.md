@@ -60,7 +60,7 @@ ruby live_agent.rb --analyze --out results/live_episodes_claude_haiku.jsonl
 
 - The testbed is a simulation of federal cloud workloads, not a production system. Resource names, tickets and accounts are synthetic.
 - Live-agent results depend on model versions; rerunning will not give identical transcripts.
-- AI assistance was used to write the plotting code and to edit the manuscript, as disclosed in the paper.
+- The figures were drawn with AI-assisted code, as noted in the figure captions.
 
 ## Citation
 
